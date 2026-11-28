@@ -1,10 +1,13 @@
+/* src/App.css */
+
 .container {
     display: grid;
     width: 700px;
     height: 400px;
     gap: 20px;
-    grid-template-rows: 1fr 200px 1fr;
-    grid-template-columns: 1fr 1fr;
+
+    grid-template-columns: 1fr 1fr;      /* два одинаковых столбца */
+    grid-template-rows: 1fr 200px 1fr;   /* первая и третья равны, вторая 200px */
 }
 
 .item {
