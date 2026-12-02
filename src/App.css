@@ -1,15 +1,18 @@
-/* src/App.css */
+body {
+    margin: 0;
+}
 
-.container {
+.grid-container {
     display: grid;
     width: 700px;
     height: 400px;
     gap: 20px;
 
-    grid-template-columns: 1fr 1fr;      /* два одинаковых столбца */
-    grid-template-rows: 1fr 200px 1fr;   /* первая и третья равны, вторая 200px */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 200px 1fr;
+    grid-auto-flow: row;
 }
 
-.item {
-    background-color: #DAA520;
+.grid-container > div {
+    background-color: #daa520;
 }
